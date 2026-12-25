@@ -1,0 +1,54 @@
+# Build outputs
+build/
+build.log
+build_out.log
+build_out.txt
+*.log
+*.build
+*.nsp
+*.elf
+*.nro
+*.nacp
+*.bak
+*.bak[0-9]*
+
+# Launcher build
+launcher/build/
+launcher/romfs/
+launcher/*.elf
+launcher/*.nro
+launcher/*.nacp
+launcher/*.nsp
+
+# Libraries (external)
+portlibs32/
+third_party/
+source/lib/
+libCars_extracted.so
+
+# Game files (each player provides their own)
+Game/
+*.apk
+
+# Emulator data, captures, working notes
+ryujinx_sd/
+captures/
+_analysis/
+_tasm_ref/
+
+# Local helper scripts with machine paths
+build.ps1
+launcher_build.ps1
+stage_to_sd.ps1
+apply_runtime_patches.ps1
+
+# Editor / OS
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+Thumbs.db
+
+# Freebuff project folder
+.freebuff/
