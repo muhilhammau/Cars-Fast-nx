@@ -90,6 +90,12 @@ It needs:
 The launcher (`launcher/`) is built with `runtime/launcher/build.sh` in the
 `devkitpro/devkita64:latest` image, after the wrapper build.
 
+## Contributors
+
+- **muhilhammau** — port author.
+- **aks796** (aks769) — android32 runtime that this port runs on.
+- **Freebuff** — coding agent used to build the port.
+
 ## Layout
 
 - `source/` - the port: JNI glue (`cars_java.c`), input (`cars_input.c`),
