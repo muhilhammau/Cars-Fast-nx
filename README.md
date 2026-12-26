@@ -32,6 +32,29 @@ Settings: `sd:/switch/cars_nx/config.ini`
 Saves:    `sd:/switch/cars_nx/sdcard/data/com.gameloft.android.ANMP.GloftCAHM/files/`
 Logs:     `sd:/switch/cars_nx/debug.log` and `crash.log`
 
+## Install on the Switch
+
+Copy these files to the SD card, keeping this layout:
+
+```
+sd:/switch/cars_nx/
+├── cars_nx.nro
+├── cars.apk
+├── config.ini              (optional; created on first run)
+└── sdcard/data/com.gameloft.android.ANMP.GloftCAHM/files/
+    └── ... game data files ...
+```
+
+- `cars_nx.nro` is the port. `cars.apk` is your own copy of the game's APK;
+  the first start unpacks `libCars.so` from it.
+- The game data files go under `sdcard/data/com.gameloft.android.ANMP.GloftCAHM/files/`.
+  The `sdcard` folder inside `Game/.../files/` is not copied (it is the
+  external-storage copy and is not needed on the Switch).
+- `config.ini` is optional; the game writes a default on first run.
+  Settings: `sd:/switch/cars_nx/config.ini`.
+- Saves: `sd:/switch/cars_nx/sdcard/data/com.gameloft.android.ANMP.GloftCAHM/files/`.
+- Logs: `sd:/switch/cars_nx/debug.log` and `crash.log`.
+
 ## Controls
 
 Touch screen: works as on the phone.
